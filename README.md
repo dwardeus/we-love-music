@@ -33,7 +33,7 @@ A music player for Windows and Linux that looks the way you want it to.
 
 ## The themes
 
-These are four of the 16.
+There are 16. Space is at the top of this page, and here are three more.
 
 | Sakura | Tokyo |
 | --- | --- |
