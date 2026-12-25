@@ -2,7 +2,7 @@
 
 **Closed beta. Only for friends, with an invite.**
 
-A music player for Windows that looks the way you want it to.
+A music player for Windows and Linux that looks the way you want it to.
 
 > **Not released yet.** We Love Music isn't finished and hasn't been fully tested for bugs. Things can still break, look wrong or change from one day to the next.
 >
@@ -33,11 +33,22 @@ The songs in the pictures are made up.
 
 You need an invite code from dwardeus. The download is only the door: without a code it doesn't open, and the app isn't in it.
 
+### Windows
+
 1. Get `We-Love-Music.zip` from [the newest release](../../releases/latest), right click it, then "Extract all".
 2. Open the folder and double click `Music.exe`. If Windows shows a blue box: "More info", then "Run anyway".
 3. Type in your invite code. You need it only once.
 
 It needs Windows 10 or 11 with 64 bit.
+
+### Linux
+
+1. Get `We-Love-Music-Linux.tar.gz` from [the newest release](../../releases/latest) and unpack it.
+2. Open a terminal in the folder `Music` and type `./Music.sh`. The first start downloads the parts it needs (about 225 MB) into its own folder. Nothing gets installed in your system.
+3. Type in your invite code. You need it only once.
+
+It needs a 64 bit PC (x86_64) and Python 3.12, 3.13 or 3.14. So far it's only tested on Nobara.
+On Ubuntu, Debian and Mint you may need `sudo apt install python3-venv libxcb-cursor0` first.
 
 ---
 
