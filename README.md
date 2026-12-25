@@ -27,7 +27,7 @@ A music player for Windows that looks the way you want it to.
 | **Midnight** | **The door for friends** |
 | ![The Midnight theme](pictures/midnight.jpg) | ![The window that asks for the invite code](pictures/door.jpg) |
 
-The name and the songs in the pictures are made up.
+The songs in the pictures are made up.
 
 ## How to get in
 
