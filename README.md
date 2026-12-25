@@ -12,11 +12,11 @@ A music player for Windows and Linux that looks the way you want it to.
 
 ## What it does
 
-- Plays songs from YouTube Music, or from your own Spotify (needs Premium)
+- Plays songs from YouTube Music or your own Spotify (needs Premium)
 - 16 themes, each with its own search bar, buttons and player bar
 - A profile with badges and your listening time
 - A leaderboard with your friends
-- Lyrics, videos, a vinyl page and a beat visualizer
+- Lyrics and videos (with YouTube Music), a vinyl page and a beat visualizer
 - Updates itself
 
 ## The tabs
