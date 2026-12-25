@@ -19,7 +19,21 @@ A music player for Windows and Linux that looks the way you want it to.
 - Lyrics, videos, a vinyl page and a beat visualizer
 - Updates itself
 
-## How it looks
+## The tabs
+
+**Home**
+
+![Home: songs to listen to again and new ones](pictures/tab-home.jpg)
+
+| Liked | Playlists |
+| --- | --- |
+| ![My liked songs](pictures/tab-liked.jpg) | ![My playlists](pictures/tab-playlists.jpg) |
+| **Vinyl** | **Leaderboard** |
+| ![Albums as records](pictures/tab-vinyl.jpg) | ![Who listened most this week](pictures/tab-board.jpg) |
+
+## The themes
+
+These are four of the 16.
 
 | Sakura | Tokyo |
 | --- | --- |
@@ -27,7 +41,7 @@ A music player for Windows and Linux that looks the way you want it to.
 | **Midnight** | **The door for friends** |
 | ![The Midnight theme](pictures/midnight.jpg) | ![The window that asks for the invite code](pictures/door.jpg) |
 
-The songs in the pictures are made up.
+The songs, albums and friends in the pictures are made up.
 
 ## How to get in
 
@@ -54,4 +68,4 @@ On Ubuntu, Debian and Mint you may need `sudo apt install python3-venv libxcb-cu
 
 made by dwardeus. Not made or approved by Spotify or YouTube.
 
-Photos in the pictures, cropped and darkened: Space by NASA, ESA and the Hubble Heritage Team (public domain). From Wikimedia Commons: Sakura by MaedaAkihiko and Tokyo by Basile Morin (both [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)); blossoms in the player bar by Famartin, lantern by Hykw-a4 and moon by Gregory H. Revera (all [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)).
+Photos in the pictures, cropped, darkened and for the covers also recoloured: Space by NASA, ESA and the Hubble Heritage Team, Aurora by the US Air Force and the record by Evan-Amos (all public domain). From Wikimedia Commons: Sakura by MaedaAkihiko and Tokyo by Basile Morin (both [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)); Storm by Maxime Raynal ([CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)); jellyfish by W.carter (CC0); blossoms in the player bar by Famartin, lantern by Hykw-a4 and moon by Gregory H. Revera (all [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)).
