@@ -5,6 +5,10 @@
 A music player for Windows that looks the way you want it to.
 
 > **Not released yet.** We Love Music isn't finished and hasn't been fully tested for bugs. Things can still break, look wrong or change from one day to the next.
+>
+> **It will be open source.** The code comes to this page with the release. Until then only friends can get in.
+
+![The Space theme](pictures/space.jpg)
 
 ## What it does
 
@@ -14,6 +18,16 @@ A music player for Windows that looks the way you want it to.
 - A leaderboard with your friends
 - Lyrics, videos, a vinyl page and a beat visualizer
 - Updates itself
+
+## How it looks
+
+| Sakura | Tokyo |
+| --- | --- |
+| ![The Sakura theme](pictures/sakura.jpg) | ![The Tokyo theme](pictures/tokyo.jpg) |
+| **Midnight** | **The door for friends** |
+| ![The Midnight theme](pictures/midnight.jpg) | ![The window that asks for the invite code](pictures/door.jpg) |
+
+The name and the songs in the pictures are made up.
 
 ## How to get in
 
@@ -28,3 +42,5 @@ It needs Windows 10 or 11 with 64 bit.
 ---
 
 made by dwardeus. Not made or approved by Spotify or YouTube.
+
+Photos in the pictures, cropped and darkened: Space by NASA, ESA and the Hubble Heritage Team (public domain). From Wikimedia Commons: Sakura by MaedaAkihiko and Tokyo by Basile Morin (both [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)); blossoms in the player bar by Famartin, lantern by Hykw-a4 and moon by Gregory H. Revera (all [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)).
